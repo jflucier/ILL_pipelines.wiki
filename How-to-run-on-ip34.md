@@ -17,8 +17,8 @@ cp /path/to/your/fastq /net/nfs-ip34/home/def-ilafores/analysis/20230216_metagen
 
 |           |                               |                               |
 |-----------|-------------------------------|-------------------------------|
-| sample1 	| /path/to/sample1.R1.fastq 	| /path/to/sample1.R2.fastq 	|
-| sample2 	| /path/to/sample2.R1.fastq 	| /path/to/sample2.R2.fastq 	|
+| sample1 	| /net/nfs-ip34/home/def-ilafores/analysis/20230216_metagenome_test/data/testset-projet_PROVID19/sample1.R1.fastq 	| /net/nfs-ip34/home/def-ilafores/analysis/20230216_metagenome_test/data/testset-projet_PROVID19/sample1.R2.fastq 	|
+| sample2 	| /net/nfs-ip34/home/def-ilafores/analysis/20230216_metagenome_test/data/testset-projet_PROVID19/sample2.R1.fastq 	| /net/nfs-ip34/home/def-ilafores/analysis/20230216_metagenome_test/data/testset-projet_PROVID19/sample2.R2.fastq 	|
 | etc...  	| etc...                    	| etc...                    	|
 
 **Important note: TSV files must not have header line.**
